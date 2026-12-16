@@ -1,5 +1,5 @@
 /**
- * student mini result check system
+ * student mini student check system
  */
 let students = [
   {
@@ -26,6 +26,5 @@ function checkResult(marks) {
 
 for (let i = 0; i < students.length; i++) {
   let result = checkResult(students[i].marks);
-
   console.log(students[i].name + ": " + result);
 }
